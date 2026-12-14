@@ -1,0 +1,20 @@
+.fondo{background: linear-gradient(270deg, #e74e4e, #8585f7, #ffff68);
+background-size: 400% 400%;
+animation: fondo1 6s ease infinite;
+min-height: 100vh;}
+
+.Mario {position:relative; width: 100px; height: 140px; }
+.Mario img{ position: absolute; left: 0; top: 0; image-rendering: pixelated;}
+
+.f1 { opacity: 1;}
+.f2{ opacity: 0;}
+
+.Mario:hover .f1{ animation: cuadro1 .4s steps(1) infinite;}
+.Mario:hover .f2{ animation: cuadro2 .4s steps(1) infinite;}
+
+@keyframes cuadro1{ 0%{ opacity: 1;} 50%{opacity: 0;}}
+@keyframes cuadro2{0%{opacity: 0;} 50%{opacity: 1;}}
+@keyframes fondo1{
+    0%{background-position: 0% 50%;}
+50%{background-position: 100% 50%;}
+100%{background-position: 0% 50%;}}
